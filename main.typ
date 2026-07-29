@@ -3,7 +3,7 @@
 #set block(breakable: false)
 
 #show: postcard.with(
-  motif: read(encoding: none, "retro-landscape.png"),
+  motif: read(encoding: none, "sideA.svg"),
   background-motif: image(width: 85%, "triangles.png"),
   margin: 5%,
   paper: "a6",
