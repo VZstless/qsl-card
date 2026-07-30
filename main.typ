@@ -8,6 +8,8 @@
 
 #place(top + left, dx: -5mm, dy: -5mm, image("sideA.svg", width: 148mm, height: 105mm))
 
+#place(top + left, dx: -5mm, dy: -5mm, image("sideA-upperlayer.svg", width: 148mm, height: 105mm))
+
 #pagebreak()
 
 #place(top + left, dx: -5mm, dy: -5mm, image("sideB.svg", width: 148mm, height: 105mm))
