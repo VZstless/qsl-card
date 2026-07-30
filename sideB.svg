@@ -25,8 +25,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="1.2770788"
-     inkscape:cx="384.07968"
-     inkscape:cy="258.79375"
+     inkscape:cx="384.07967"
+     inkscape:cy="259.57678"
      inkscape:window-width="1920"
      inkscape:window-height="1126"
      inkscape:window-x="0"
@@ -53,5 +53,5 @@
        id="image1"
        x="-551.61115"
        y="-413.73041"
-       transform="scale(-1)"
-       style="filter:url(#filter115);opacity:0.3;fill:#ffb380" /></g></svg>
+       transform="matrix(-1.6906438,0,0,-1.6906438,-274.08225,-193.16274)"
+       style="opacity:0.3;fill:#ffb380;filter:url(#filter115)" /></g></svg>
