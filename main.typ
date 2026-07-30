@@ -1,4 +1,4 @@
-#set text(font: ("JetBrains Mono", "Noto Sans CJK SC"), size: 9pt)
+#set text(font: ("JetBrains Mono", "Noto Sans CJK SC"), size: 9.5pt)
 
 #set page(
   width: 148mm,
@@ -11,19 +11,24 @@
 #pagebreak()
 
 #place(top + left, dx: -5mm, dy: -5mm, image("sideB.svg", width: 148mm, height: 105mm))
+#place(top + right, dx: -5mm, dy: 5mm, image("logo_IARU_CRAC.jpg", width: 22mm))
 
 == Amateur Radio Station From P.R.China
 TO: \
 CONFIRM: [ ] 2-WAY QSO [ ] SWL REPORT \
-ZIPCODE: #h(1fr)CQ ZONE: #h(0.5fr)ITU ZONE: #h(0.5fr) \
+ZIPCODE: #box(width: 30mm)[] 
+CQ ZONE: #box(width: 9mm)[] 
+ITU ZONE: #box(width: 9mm)[] 
+\
 
-#set table(stroke: 0.5pt, inset: (x: 5pt, y: 4pt), align: top)
+#set table(stroke: 0.5pt, inset: (x: 4pt, y: 3pt), align: top)
 
-#align(center + horizon)[
+#v(1mm)
+#align(center)[
   #table(
     columns: (1fr, 1fr, 1fr, 1fr, 1fr),
     rows: (auto, 5mm, auto, 5mm, auto, 5mm, auto, 7mm),
-    [*DATE*], [*UTC*], [*BAND*], [*MODE*], [*RST*],
+    [*DATE(D-M-Y)*], [*UTC*], [*BAND*], [*MODE*], [*RST*],
     [], [], [], [], [],
     [*CALL*], [*GRID*], [*SAT*], table.cell(colspan: 2)[*OPERATOR*],
     [], [], [], table.cell(colspan: 2)[],
