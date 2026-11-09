@@ -1,4 +1,4 @@
-#set text(font: ("JetBrains Mono", "Noto Sans CJK SC"), size: 9.5pt)
+#set text(font: ("Noto Serif", "Noto Sans CJK SC"), size: 9.5pt)
 
 #set page(
   width: 148mm,
